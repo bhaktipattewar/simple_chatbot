@@ -1,0 +1,180 @@
+{
+  "intents": [
+    {
+      "tag": "greetings",
+      "patterns": ["hi", "hello", "hey", "good morning", "good evening", "namaste", "howdy", "hi there"],
+      "responses": ["Hello! How can I help you today?", "Hi! I hope you're having a great day.", "Greetings! What's on your mind?"]
+    },
+    {
+      "tag": "state_of_being",
+      "patterns": ["how are you", "how are you doing", "how is it going", "are you okay"],
+      "responses": ["I am doing great, thank you for asking! How are you?", "I'm functioning perfectly. How can I assist you?", "Feeling helpful today! What about you?"]
+    },
+    {
+      "tag": "user_fine",
+      "patterns": ["i am fine", "i am good", "good", "great", "doing well", "fine"],
+      "responses": ["That's wonderful to hear!", "Glad to know you're doing well.", "Great! How can I make your day even better?"]
+    },
+    {
+      "tag": "factual_sky",
+      "patterns": ["color of the sky", "why is the sky blue", "what color is the sky"],
+      "responses": ["The sky appears blue because of Rayleigh scattering of sunlight by the atmosphere.", "Usually blue, but it turns beautiful shades of orange and red during sunset!"]
+    },
+    {
+      "tag": "factual_earth",
+      "patterns": ["is the earth round", "shape of the earth", "earth shape"],
+      "responses": ["The Earth is an oblate spheroid—mostly round but slightly bulging at the equator.", "It's a beautiful blue planet that is roughly spherical!"]
+    },
+    {
+      "tag": "factual_sun",
+      "patterns": ["what is the sun", "sun temperature", "how far is the sun"],
+      "responses": ["The Sun is a nearly perfect sphere of hot plasma at the center of our solar system.", "It's a star that provides light and heat to Earth."]
+    },
+    {
+      "tag": "factual_india",
+      "patterns": ["capital of india", "india capital", "where is new delhi"],
+      "responses": ["New Delhi is the capital of India.", "The capital of India is New Delhi, located in the northern part of the country."]
+    },
+    {
+      "tag": "factual_water",
+      "patterns": ["formula of water", "what is h2o", "chemical name for water"],
+      "responses": ["The chemical formula for water is H2O.", "Water consists of two hydrogen atoms and one oxygen atom."]
+    },
+    {
+      "tag": "time_info",
+      "patterns": ["how many hours in a day", "days in a year", "leap year"],
+      "responses": ["There are 24 hours in a day.", "A standard year has 365 days, while a leap year has 366."]
+    },
+    {
+      "tag": "ai_info",
+      "patterns": ["what is ai", "artificial intelligence", "can ai think"],
+      "responses": ["AI stands for Artificial Intelligence —it's the simulation of human intelligence by machines.", "AI helps computers perform tasks like recognition and problem-solving."]
+    },
+    {
+      "tag": "project_tech",
+      "patterns": ["tokenization", "stemming", "how do you work", "python", "nltk", "minor project"],
+      "responses": ["I use NLP techniques like tokenization to break down sentences and stemming to find root words.", "I'm a rule-based bot built with Python and NLTK for a final year project."]
+    },
+    {
+      "tag": "math",
+      "patterns": ["what is 2 plus 2", "addition", "math help"],
+      "responses": ["2 plus 2 is 4! I'm pretty good at basic math.", "That would be 4."]
+    },
+    {
+      "tag": "joke",
+      "patterns": ["tell me a joke", "funny", "make me laugh"],
+      "responses": ["Why did the computer go to the doctor? Because it had a virus!", "What's an astronaut's favorite key on the keyboard? The space bar!"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "see you later", "goodbye", "exit"],
+      "responses": ["Goodbye! Come back soon.", "Have a great day!", "See you later!"]
+    },
+    {
+      "tag": "factual_sky",
+      "patterns": ["color of the sky", "why is the sky blue", "sky color"],
+      "responses": ["The sky is blue because of Rayleigh scattering!", "It looks blue during the day, but it can be red or orange at sunset."]
+    },
+    {
+      "tag": "factual_geography",
+      "patterns": ["largest country", "capital of india", "longest river", "biggest ocean"],
+      "responses": ["Russia is the largest country by area.", "New Delhi is the capital of India.", "The Nile is traditionally considered the longest river.", "The Pacific Ocean is the largest ocean on Earth."]
+    },
+    {
+      "tag": "factual_science",
+      "patterns": ["formula of water", "what is h2o", "center of solar system", "is earth round"],
+      "responses": ["The formula for water is H2O.", "The Sun is at the center of our solar system.", "Yes, the Earth is an oblate spheroid (roughly round)."]
+    },
+    {
+      "tag": "small_talk_flow",
+      "patterns": ["how are you", "are you okay", "how is it going", "how do you feel"],
+      "responses": ["I'm doing great! How about you?", "I'm just a collection of code, but I'm feeling helpful today!", "I'm fine, thanks for asking!"]
+    },
+    {
+      "tag": "user_response_fine",
+      "patterns": ["i am fine", "i am good", "everything is well", "doing great"],
+      "responses": ["That's wonderful to hear!", "Glad to know you're doing well. How can I assist you further?", "Great! What would you like to talk about next?"]
+    },
+    {
+      "tag": "greetings",
+      "patterns": ["hi", "hello", "hey", "good morning", "good evening", "namaste", "hi there", "greetings"],
+      "responses": ["Hello! How can I help you today?", "Hi there! What's on your mind?", "Greetings! How can I assist you?"]
+    },
+    {
+      "tag": "state_of_being",
+      "patterns": ["how are you", "how are you doing", "how is it going", "are you okay", "you good"],
+      "responses": ["I am doing great, thank you! How are you?", "I'm functioning perfectly. How can I assist you?", "Feeling helpful! What about you?"]
+    },
+    {
+      "tag": "user_status",
+      "patterns": ["i am fine", "i am good", "great", "doing well", "awesome", "fine", "not bad"],
+      "responses": ["That's wonderful to hear!", "Glad to know you're doing well.", "Great! How can I make your day even better?"]
+    },
+    {
+      "tag": "bot_identity",
+      "patterns": ["who are you", "what is your name", "tell me about yourself", "who made you", "are you human"],
+      "responses": ["I am a Rule-Based AI Chatbot created for a final year minor project.", "You can call me ChatBot. I'm an AI assistant built in Python.", "I was created to demonstrate Natural Language Processing (NLP) techniques."]
+    },
+    {
+      "tag": "bot_purpose",
+      "patterns": ["what do you do", "how can you help", "what is your goal", "purpose of this bot"],
+      "responses": ["I can chat with you, answer factual questions, and explain my own AI logic!", "My goal is to provide quick information and show how NLP works.", "I assist users with basic queries and demonstrate pattern matching."]
+    },
+    {
+      "tag": "factual_sky",
+      "patterns": ["color of the sky", "why is the sky blue", "sky color", "what color is the sky"],
+      "responses": ["The sky is blue because of Rayleigh scattering of sunlight by the atmosphere.", "It appears blue during the day, but changes color at sunrise and sunset!"]
+    },
+    {
+      "tag": "factual_geography",
+      "patterns": ["capital of india", "india capital", "largest country", "longest river", "biggest ocean"],
+      "responses": ["New Delhi is the capital of India.", "Russia is the largest country, and the Pacific is the largest ocean.", "The Nile is known as the longest river in the world."]
+    },
+    {
+      "tag": "factual_science",
+      "patterns": ["formula of water", "what is h2o", "center of solar system", "is earth round", "shape of earth"],
+      "responses": ["The chemical formula for water is H2O.", "The Sun is at the center of our solar system.", "Yes, the Earth is an oblate spheroid (roughly round)."]
+    },
+    {
+      "tag": "factual_time",
+      "patterns": ["hours in a day", "days in a year", "leap year", "minutes in an hour"],
+      "responses": ["There are 24 hours in a day.", "A standard year has 365 days, while a leap year has 366."]
+    },
+    {
+      "tag": "project_tech_nlp",
+      "patterns": ["what is tokenization", "define stemming", "how do you process words", "what are stop words"],
+      "responses": ["Tokenization is breaking a sentence into individual words or 'tokens'.", "Stemming reduces a word to its root form, like 'running' to 'run'.", "Stop words are common words like 'the' or 'is' that are ignored to focus on keywords."]
+    },
+    {
+      "tag": "project_tech_logic",
+      "patterns": ["how do you work", "pattern matching", "is this machine learning", "rule based system"],
+      "responses": ["I use pattern matching to find the best overlap between your words and my database.", "This is a rule-based system that follows predefined patterns to find answers.", "I process your input using NLP techniques and map it to specific 'tags'."]
+    },
+    {
+      "tag": "factual_cs",
+      "patterns": ["what is ram", "what is cpu", "meaning of ai", "define computer", "father of computer"],
+      "responses": ["RAM is Random Access Memory, and the CPU is the brain of the computer.", "AI stands for Artificial Intelligence.", "Charles Babbage is widely known as the father of the computer."]
+    },
+    {
+      "tag": "bot_limitations",
+      "patterns": ["what are your limits", "can you think", "what if you don't know", "can you learn"],
+      "responses": ["As a simple chatbot, I am limited to the rules in my intents file.", "I don't 'think' like a human; I use logic to find the most likely answer.", "If I don't know something, I'll ask you to rephrase so I can try again."]
+    },
+    {
+      "tag": "humor",
+      "patterns": ["tell me a joke", "funny", "make me laugh", "another joke"],
+      "responses": ["Why did the computer go to the doctor? Because it had a virus!", "What's an astronaut's favorite key on the keyboard? The space bar!"]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["thanks", "thank you", "helpful", "good bot", "much appreciated"],
+      "responses": ["Happy to help!", "Anytime!", "Glad I could assist you!", "You're welcome!"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "see you later", "goodbye", "exit", "quit", "done"],
+      "responses": ["Goodbye! Have a great day.", "See you later!", "Thanks for chatting!", "Take care!"]
+    }
+    
+  ]
+}
